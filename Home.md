@@ -1,6 +1,6 @@
 [Welcome to the VRAM_Expansion wiki!](https://github.com/barionleg/VRAM_Expansion/wiki/Home)
 
-
+lokalt: 2 ​ 3 D:\KIM\I_VICE_13\files files\MSIExtractor_v4.01
 
 # VRAM_Expansion
 VRAM Expansion Board for Yamaha MSX Computers
